@@ -11,3 +11,7 @@ GitHub Pages, fonte `main` / `(root)`. Em um repositório de projeto, o endereç
 Código de gameplay e documentação interna: repositório privado topwantedrpg/topwanted (migração controlada; histórico original preservado). O portal não executa comandos administrativos ou consulta o runtime.
 
 Projeto independente de fãs, não afiliado aos titulares de GTA ou FiveM.
+
+
+## Atualização documental — 01/12/2026
+Portal revisado com base no relatório técnico das 11h53 (Brasília). Distingue a base instalada, candidatos testados ainda não implantados, funcionalidades em verificação e plano de 69 atividades. Concessionárias preservadas; conversíveis em verificação; somente funcionalidades no mapa original. Não contém estado ao vivo nem promete disponibilidade pública.
