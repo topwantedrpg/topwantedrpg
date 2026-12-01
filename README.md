@@ -15,3 +15,7 @@ Projeto independente de fãs, não afiliado aos titulares de GTA ou FiveM.
 
 ## Atualização documental — 01/12/2026
 Portal revisado com base no relatório técnico das 11h53 (Brasília). Distingue a base instalada, candidatos testados ainda não implantados, funcionalidades em verificação e plano de 69 atividades. Concessionárias preservadas; conversíveis em verificação; somente funcionalidades no mapa original. Não contém estado ao vivo nem promete disponibilidade pública.
+
+
+## Regras de gameplay — 01/12/2026
+Seção pública `#regras-veiculos` reúne design de gacha, exclusividade, concessionárias de comuns, garagens, custódia, 911, alerta policial, recuperação, seguro e fiança. Prazo de 168 horas da primeira denúncia, mesmo desligada; recuperação física antes do vencimento. Regras de design não são afirmações de instalação. Parâmetros pendentes identificados. Roadmap: 77 atividades.
