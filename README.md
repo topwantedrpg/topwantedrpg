@@ -1,0 +1,13 @@
+# TOP WANTED RPG — Portal oficial
+
+Portal estático em português do projeto automotivo TOP WANTED RPG.
+
+## Publicação
+GitHub Pages, fonte `main` / `(root)`. Em um repositório de projeto, o endereço esperado é https://topwantedrpg.github.io/topwantedrpg/ após ativação e publicação verificadas. Não confundir endereço esperado com site online confirmado.
+
+## Manutenção
+`index.html` contém o portal, com CSS e JavaScript locais, sem dependência de servidor ou banco. Atualize roadmap, controles e tecnologias conforme evidências verificadas. Preserve os estados de instalação, homologação, revisão e planejamento. Não publique IPs internos, segredos, logs privados, dados de jogadores ou detalhes operacionais sensíveis.
+
+Código de gameplay e documentação interna: repositório privado topwantedrpg/topwanted (migração controlada; histórico original preservado). O portal não executa comandos administrativos ou consulta o runtime.
+
+Projeto independente de fãs, não afiliado aos titulares de GTA ou FiveM.
