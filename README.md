@@ -19,3 +19,7 @@ Portal revisado com base no relatório técnico das 11h53 (Brasília). Distingue
 
 ## Regras de gameplay — 01/12/2026
 Seção pública `#regras-veiculos` reúne design de gacha, exclusividade, concessionárias de comuns, garagens, custódia, 911, alerta policial, recuperação, seguro e fiança. Prazo de 168 horas da primeira denúncia, mesmo desligada; recuperação física antes do vencimento. Regras de design não são afirmações de instalação. Parâmetros pendentes identificados. Roadmap: 77 atividades.
+
+
+## Recuperação V1 — atualização
+Sem garagens clandestinas na primeira versão. Carro abandonado no mapa: dobro da área imprecisa normal. Precisão apenas com dono em viatura autorizada e alguém dirigindo o veículo roubado. Prazo de 168h e regras do 911 preservados.
