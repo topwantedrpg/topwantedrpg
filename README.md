@@ -23,3 +23,7 @@ Seção pública `#regras-veiculos` reúne design de gacha, exclusividade, conce
 
 ## Recuperação V1 — atualização
 Sem garagens clandestinas na primeira versão. Carro abandonado no mapa: dobro da área imprecisa normal. Precisão apenas com dono em viatura autorizada e alguém dirigindo o veículo roubado. Prazo de 168h e regras do 911 preservados.
+
+
+## Portal em abas — 03/12/2026
+Navegação por hash com oito abas, mantendo links diretos e conteúdo anterior de referência. Roadmap: 78 IDs do plano oficial v2.77, cruzados por ID com o estado documental do executor. Descrições públicas revisadas, com instalação/ativação/homologação separadas; não publicar JSON privado bruto. Dez pendências relatadas, incluindo desaparecimento da ambulância; prioridades propostas de triagem não alteram automaticamente a fila interna. O portal é estático e sem consultas ao servidor de jogo. Para atualização futura, conferir as revisões canônicas, revisar as descrições e pendências, verificar unicidade dos IDs e links, testar abas/filtros em desktop e celular e confirmar publicação do Pages. Nenhuma mudança de gameplay ou servidor decorre desta atualização.
