@@ -31,3 +31,7 @@ Navegação por hash com nove abas, mantendo links diretos e conteúdo anterior 
 
 ## DEVLINK — 03/12/2026
 A aba `#devlink` apresenta a finalidade, o fluxo e os estados do canal operacional, com situação documental verificada. Fonte privada: `docs/DEVELOPMENT_BLOCKERS.md`. Atualizar apenas resumos e contagens explicitamente conferidos, sem publicar detalhes sensíveis de acesso, infraestrutura, permissões, logs ou respostas privadas. Sem consultas automáticas ao repositório privado, credenciais no navegador ou polling; ausência de dados deve permanecer não confirmada, nunca zero por inferência.
+
+
+## Ranking do roadmap — 03/12/2026
+A aba `#roadmap` mostra o ranking de `focus_order` da revisão oficial v2.77, fase ativa V1.0: 62 posições, 57 abertas, cinco homologadas e 16 atividades de fases posteriores. A classificação P0–P4 é separada da ordem de foco; elegibilidade, dependências e gates continuam a governar execução. O modo de reorganização é uma proposta local temporária, sem alteração do GitHub privado, e permite mover itens abertos mantendo posições homologadas e exportar a lista completa para revisão pelo coordenador. Atualizar rankings com a fila canônica; não publicar estado de elegibilidade como se fosse medição ao vivo. Sem persistência de credenciais ou escrita no servidor.
