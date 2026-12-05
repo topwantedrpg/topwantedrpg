@@ -35,3 +35,7 @@ A aba `#devlink` apresenta a finalidade, o fluxo e os estados do canal operacion
 
 ## Ranking do roadmap — 03/12/2026
 A aba `#roadmap` mostra o ranking de `focus_order` da revisão oficial v2.77, fase ativa V1.0: 62 posições, 57 abertas, cinco homologadas e 16 atividades de fases posteriores. A classificação P0–P4 é separada da ordem de foco; elegibilidade, dependências e gates continuam a governar execução. O modo de reorganização é uma proposta local temporária, sem alteração do GitHub privado, e permite mover itens abertos mantendo posições homologadas e exportar a lista completa para revisão pelo coordenador. Atualizar rankings com a fila canônica; não publicar estado de elegibilidade como se fosse medição ao vivo. Sem persistência de credenciais ou escrita no servidor.
+
+
+## Homologação — 05/12/2026
+As nove abas foram revisadas com o recorte de 32 frentes do ambiente de testes, separado do ranking geral histórico de 78 IDs. Origem: snapshot administrativo privado 30121-homologacao-2026-12-05-r1. Preservar estados de implantação, correção, validação parcial, bloqueio e planejamento. A publicação do HTML não comprova atualização do F11 nem disponibilidade ao vivo. Não expor logs, credenciais ou dados privados.
