@@ -13,7 +13,7 @@ O portal deve apresentar exclusivamente informações úteis ao jogador. A docum
 - Controles: atalhos essenciais de jogador; configurações podem variar.
 
 ### Regras de apresentação
-Manrope, vermelho e azul, botões sólidos e degradês apenas em linhas decorativas. Download azul, conexão vermelha, ambos repetidos em todas as páginas. Sempre tentar o link https://cfx.re/join/7b3veba primeiro; somente se falhar, abrir BROWSE SERVER e digitar exatamente `>179.0.177.146:30120`, sem `connect`.
+Manrope, vermelho e azul, botões sólidos e degradês apenas em linhas decorativas. Download azul e conexão vermelha. Apenas um botão de download visível por página: no passo de instalação em Como jogar e no cabeçalho das demais páginas. Sempre tentar o link https://cfx.re/join/7b3veba primeiro; somente se falhar, abrir BROWSE SERVER e digitar exatamente `>179.0.177.146:30120`, sem `connect`.
 
 ### Manutenção e verificação
 Fonte GitHub Pages: `main` / raiz. O HTML estático contém cinco páginas navegáveis por hash, sem dependência do servidor de jogo. A página exclusiva de mecânicas usa `#mecanicas`. Os links antigos para abas técnicas retornam à página de acesso. Não publicar segredos, registros privados, dados de jogadores nem detalhes técnicos operacionais. Não afirmar que funcionalidades estão disponíveis ao vivo sem verificação.
@@ -26,3 +26,7 @@ O portal técnico anterior e todas as decisões documentadas estão preservados 
 
 ### Identidade do sistema Top Wanted — 09/12/2026
 Definição expressa pelo responsável: ranking de fugas contra a polícia NPC, realista e severa. Quanto maior a habilidade de escapar, melhor a posição no ranking. A apresentação pública destaca essa identidade na página inicial, na aba O jogo, nas mecânicas de polícia e no FAQ (16 perguntas). Não foram definidos novos critérios de pontuação, fórmula ou regras de desempate; esta atualização é de comunicação, não comprova o funcionamento ao vivo do ranking. Commit HTML: `b8a46b8559330c1e9d487b3dd2203e386bb7d8bd`.
+
+
+### Simplificação de botões — 09/12/2026
+Reduzidos de nove para dois links de download no HTML, com somente um visível por página. Removidas as repetições de download no FAQ, rodapé e CTAs inferiores; removido o bloco intermediário redundante de conexão. A conexão permanece disponível no cabeçalho, no passo principal e no CTA final de cada página. Commit HTML: `cc7038f5f2befc796ab4296a73ff88fab3638a87`.
