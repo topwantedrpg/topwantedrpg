@@ -51,3 +51,7 @@ Verificação: nove seções preservadas, quatro ocorrências do download e cinc
 
 ## FAQ para jogadores — 09/12/2026
 Decisões explícitas: experiência solo com ação e eventos; carros não são vendidos por dinheiro real; exclusividade global de uma unidade patrimonial por modelo. Aquisição de comuns na concessionária ou em cargas, raros e super-raros por sorteio de cargas, conforme regras públicas já documentadas. Veículos temporários NPC não representam patrimônio. O FAQ contém 12 perguntas com respostas visíveis, layout responsivo e links de instalação e conexão repetidos. Mantida a ressalva de implementação/homologação das regras de aquisição. Commit HTML: `89a0a0b6c4e120fb9643cda7c7d454eb694ce206`. Sem alteração de gameplay; publicação e funcionamento ao vivo não verificados.
+
+
+## Identidade visual e requisitos — 09/12/2026
+Decisão: vermelho e azul como cores de marca; botões sólidos (download azul, conexão vermelho), degradês somente em linhas decorativas. Requisitos mínimos recolhidos por padrão, acessíveis por controle nativo de expansão; passos de entrada em três colunas no desktop e uma no celular. Manrope, FAQ, links e ordem de conexão preservados. Implementado no commit `5c062a291b540d345591e0fc4449c73095fd6981`. Verificação de código: degradês restritos a seletores de linhas, requisitos sem atributo open e JavaScript preservado. Publicação e renderização visual ainda não confirmadas.
