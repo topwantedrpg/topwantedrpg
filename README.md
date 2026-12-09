@@ -59,3 +59,7 @@ Decisão: vermelho e azul como cores de marca; botões sólidos (download azul, 
 
 ## Definição de NÃO-RP — 09/12/2026
 Decisões explícitas do projeto: sem empregos, sem obrigação de interpretar personagens, sem entrevista para entrar e sem dependência da ajuda de jogadores para progredir. Desafios PvP e PvE; jogadores não possuem armas e devem superar desafios por habilidade, estratégia e fugas. A experiência solo permanece central, com multiplayer opcional. O portal apresenta essa definição no início, em um FAQ de 15 perguntas e na aba O jogo. Commit HTML: `f2b6d6bc31bb151de70fa1de08514d9204f598e2`. Alteração documental, sem implantação de novas mecânicas; estados de homologação anteriores preservados.
+
+
+## FAQ recolhido — 09/12/2026
+As 15 perguntas do FAQ passam a usar dropdowns nativos `details/summary`, fechados por padrão e com abertura independente por clique ou teclado. Respostas, ordem, CTAs e demais abas preservados; sem JavaScript adicional. Commit HTML: `68b6aa32111b0db7fc0fc64574159b564cc00abc`. Esta decisão substitui a apresentação anterior de respostas sempre visíveis. Publicação online ainda não verificada.
