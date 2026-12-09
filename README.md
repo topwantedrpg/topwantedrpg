@@ -6,7 +6,7 @@ Portal oficial para jogadores: https://topwantedrpg.github.io/topwantedrpg/
 O portal deve apresentar exclusivamente informações úteis ao jogador. A documentação técnica, o planejamento, a homologação e a administração não pertencem às páginas públicas do jogo.
 
 ### Navegação
-- Como jogar: instruções de instalação, conexão e FAQ de 15 perguntas, com requisitos e respostas recolhidos por padrão.
+- Como jogar: instruções de instalação, conexão e FAQ de 16 perguntas, com requisitos e respostas recolhidos por padrão.
 - O jogo: identidade NÃO-RP, experiência solo, PvP/PvE, eventos e progressão.
 - Mecânicas: câmera interna, direção por teclado, câmbio manual, dano e potência, capotamento, impactos e polícia NPC; apresentação da experiência proposta, sem declarar melhorias não homologadas como implementadas.
 - Veículos: aquisição, exclusividade global, dinheiro virtual e preservação do patrimônio.
@@ -22,3 +22,7 @@ Implementação: commit `82d62a08c5a49bb40beaae264a297896c51f6616`. Verificaçã
 
 ### Histórico
 O portal técnico anterior e todas as decisões documentadas estão preservados no histórico Git, incluindo o commit do HTML anterior `68b6aa32111b0db7fc0fc64574159b564cc00abc` e a [documentação anterior](https://github.com/topwantedrpg/topwantedrpg/blob/7bd515fa4a85a0dee1a89fa6577224282e4027f9/README.md). Não republicar o conteúdo técnico no site. A documentação interna e o código de gameplay permanecem no repositório privado topwantedrpg/topwanted.
+
+
+### Identidade do sistema Top Wanted — 09/12/2026
+Definição expressa pelo responsável: ranking de fugas contra a polícia NPC, realista e severa. Quanto maior a habilidade de escapar, melhor a posição no ranking. A apresentação pública destaca essa identidade na página inicial, na aba O jogo, nas mecânicas de polícia e no FAQ (16 perguntas). Não foram definidos novos critérios de pontuação, fórmula ou regras de desempate; esta atualização é de comunicação, não comprova o funcionamento ao vivo do ranking. Commit HTML: `b8a46b8559330c1e9d487b3dd2203e386bb7d8bd`.
