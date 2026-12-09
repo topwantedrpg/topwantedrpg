@@ -1,6 +1,6 @@
-# TOP WANTED RPG — Portal oficial
+# TOP WANTED — NÃO-RP — Portal oficial
 
-Portal estático em português do projeto automotivo TOP WANTED RPG.
+Portal estático em português do projeto automotivo TOP WANTED — NÃO-RP.
 
 ## Publicação
 GitHub Pages, fonte `main` / `(root)`. Em um repositório de projeto, o endereço esperado é https://topwantedrpg.github.io/topwantedrpg/ após ativação e publicação verificadas. Não confundir endereço esperado com site online confirmado.
@@ -39,3 +39,11 @@ A aba `#roadmap` mostra o ranking de `focus_order` da revisão oficial v2.77, fa
 
 ## Homologação — 05/12/2026
 As nove abas foram revisadas com o recorte de 32 frentes do ambiente de testes, separado do ranking geral histórico de 78 IDs. Origem: snapshot administrativo privado 30121-homologacao-2026-12-05-r1. Preservar estados de implantação, correção, validação parcial, bloqueio e planejamento. A publicação do HTML não comprova atualização do F11 nem disponibilidade ao vivo. Não expor logs, credenciais ou dados privados.
+
+
+## Portal de acesso — 09/12/2026
+Decisão: identidade pública TOP WANTED — NÃO-RP; sem classificação como RPG. O endereço do repositório permanece inalterado para preservar links existentes.
+
+Implementado em `index.html`: aba inicial Como jogar, download direto do instalador informado, requisitos mínimos em tópicos conforme [Cfx.re](https://support.cfx.re/hc/en-us/articles/27624091206812-FiveM-for-GTAV-Enhanced-system-requirements), fonte Manrope carregada por Google Fonts com fallback local, layout responsivo e botões repetidos no cabeçalho, passos, bloco final e rodapé. A conexão prioritária é https://cfx.re/join/7b3veba. Apenas se o link falhar: abrir FiveM for GTAV Enhanced, clicar em BROWSE SERVER no canto superior esquerdo, aguardar a atualização e digitar exatamente `>179.0.177.146:30120`, sem `connect` e sem console F8. O sinal maior que é parte obrigatória da instrução, não decoração. Demais abas e scripts de navegação, filtros e ranking preservados. Sem alteração de gameplay, infraestrutura ou polling.
+
+Verificação: nove seções preservadas, quatro ocorrências do download e cinco do link de conexão; sem a sigla antiga no texto da página e sem caracteres decorativos de seta. Commit do HTML: `4479d359d9a6296e1372f23c7b858ad11f92f3ee`. Validação visual, publicação do Pages e conexão real pelo cliente devem ser verificadas separadamente.
