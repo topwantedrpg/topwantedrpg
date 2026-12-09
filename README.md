@@ -6,7 +6,7 @@ Portal oficial para jogadores: https://topwantedrpg.github.io/topwantedrpg/
 O portal deve apresentar exclusivamente informações úteis ao jogador. A documentação técnica, o planejamento, a homologação e a administração não pertencem às páginas públicas do jogo.
 
 ### Navegação
-- Como jogar: instruções de instalação, conexão e FAQ de 16 perguntas, com requisitos e respostas recolhidos por padrão.
+- Como jogar: instruções de instalação, conexão e FAQ de 19 perguntas, com requisitos e respostas recolhidos por padrão.
 - O jogo: identidade NÃO-RP, experiência solo, PvP/PvE, eventos e progressão.
 - Mecânicas: câmera interna, direção por teclado, câmbio manual, dano e potência, capotamento, impactos e polícia NPC; apresentação da experiência proposta, sem declarar melhorias não homologadas como implementadas.
 - Veículos: aquisição, exclusividade global, dinheiro virtual e preservação do patrimônio.
@@ -30,3 +30,7 @@ Definição expressa pelo responsável: ranking de fugas contra a polícia NPC, 
 
 ### Simplificação de botões — 09/12/2026
 Reduzidos de nove para dois links de download no HTML, com somente um visível por página. Removidas as repetições de download no FAQ, rodapé e CTAs inferiores; removido o bloco intermediário redundante de conexão. A conexão permanece disponível no cabeçalho, no passo principal e no CTA final de cada página. Commit HTML: `cc7038f5f2befc796ab4296a73ff88fab3638a87`.
+
+
+### Localização, desempenho e periféricos — 09/12/2026
+Informações públicas fornecidas pelo responsável: servidor brasileiro, em português (PT-BR), com ping brasileiro. Otimização voltada a uma experiência mais leve que GTA Online; não há benchmark comparativo verificado nem garantia de FPS ou latência. Compatibilidade com gamepads e volantes ainda em desenvolvimento; teclado e mouse recomendados. Destaques na página inicial, O jogo, Controles e FAQ (19 perguntas). Commit HTML: `a56c89834d4dd8902072ace05b56208f74e75247`.
