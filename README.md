@@ -55,3 +55,7 @@ Decisões explícitas: experiência solo com ação e eventos; carros não são 
 
 ## Identidade visual e requisitos — 09/12/2026
 Decisão: vermelho e azul como cores de marca; botões sólidos (download azul, conexão vermelho), degradês somente em linhas decorativas. Requisitos mínimos recolhidos por padrão, acessíveis por controle nativo de expansão; passos de entrada em três colunas no desktop e uma no celular. Manrope, FAQ, links e ordem de conexão preservados. Implementado no commit `5c062a291b540d345591e0fc4449c73095fd6981`. Verificação de código: degradês restritos a seletores de linhas, requisitos sem atributo open e JavaScript preservado. Publicação e renderização visual ainda não confirmadas.
+
+
+## Definição de NÃO-RP — 09/12/2026
+Decisões explícitas do projeto: sem empregos, sem obrigação de interpretar personagens, sem entrevista para entrar e sem dependência da ajuda de jogadores para progredir. Desafios PvP e PvE; jogadores não possuem armas e devem superar desafios por habilidade, estratégia e fugas. A experiência solo permanece central, com multiplayer opcional. O portal apresenta essa definição no início, em um FAQ de 15 perguntas e na aba O jogo. Commit HTML: `f2b6d6bc31bb151de70fa1de08514d9204f598e2`. Alteração documental, sem implantação de novas mecânicas; estados de homologação anteriores preservados.
