@@ -34,3 +34,6 @@ Reduzidos de nove para dois links de download no HTML, com somente um visível p
 
 ### Localização, desempenho e periféricos — 09/12/2026
 Informações públicas fornecidas pelo responsável: servidor brasileiro, em português (PT-BR), com ping brasileiro. Otimização voltada a uma experiência mais leve que GTA Online; não há benchmark comparativo verificado nem garantia de FPS ou latência. Compatibilidade com gamepads e volantes ainda em desenvolvimento; teclado e mouse recomendados. Destaques na página inicial, O jogo, Controles e FAQ (19 perguntas). Commit HTML: `a56c89834d4dd8902072ace05b56208f74e75247`.
+
+### Polícia original do GTA 5 Online — 10/12/2026 (decisão vigente)
+Por determinação do responsável, a polícia NPC deve ser 100% original do GTA 5 Online, com dificuldade nativa, sem aumento ou redução artificial. Esta diretriz substitui a descrição pública anterior de polícia aprimorada, realista e severa. Preservam-se o ranking de fugas e as regras próprias das missões. O portal foi corrigido na página inicial, no FAQ, em O jogo e em Mecânicas. Alteração exclusivamente editorial; não comprova homologação integral do comportamento policial no servidor. Commit HTML: `74b5ca544ee846c02f771f5abff7ae869a9dbaa5`.
